@@ -23,6 +23,7 @@ export interface Asset {
   status: AssetStatus;
   accent: AssetAccent;
   format: string;
+  image?: string;
 }
 
 export type ApprovalStatus = 'pending' | 'approved' | 'changes';
@@ -38,6 +39,7 @@ export interface Approval {
   version: string;
   accent: AssetAccent;
   note: string;
+  image?: string;
 }
 
 export type ContentStatus = 'review' | 'approved' | 'changes' | 'scheduled';

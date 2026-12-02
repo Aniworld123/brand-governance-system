@@ -190,17 +190,26 @@ function StatusBadge({ status, t }: { status: AssetStatus | ContentStatus | Appr
 
 function AssetArtwork({ asset, compact = false }: { asset: Asset; compact?: boolean }) {
   return (
-    <div className={`asset-art accent-${asset.accent} ${compact ? 'compact' : ''}`}>
-      <span className="art-grid" />
-      <span className="art-orb art-orb-one" />
-      <span className="art-orb art-orb-two" />
-      <span className="art-monogram">b.</span>
+    <div className={`asset-art accent-${asset.accent} ${compact ? 'compact' : ''} ${asset.image ? 'has-photo' : ''}`}>
+      {asset.image ? (
+        <>
+          <img className="asset-photo" src={asset.image} alt="" loading="lazy" />
+          <span className="asset-photo-tint" />
+        </>
+      ) : (
+        <>
+          <span className="art-grid" />
+          <span className="art-orb art-orb-one" />
+          <span className="art-orb art-orb-two" />
+          <span className="art-monogram">b.</span>
+        </>
+      )}
       {asset.type === 'video' && (
         <span className="art-play">
           <Play size={compact ? 15 : 20} fill="currentColor" />
         </span>
       )}
-      {asset.type === 'document' && !compact && <FileText className="art-document" size={34} />}
+      {asset.type === 'document' && !compact && !asset.image && <FileText className="art-document" size={34} />}
       <span className="art-format">{asset.format}</span>
     </div>
   );
@@ -503,8 +512,8 @@ export default function App() {
   const [language, setLanguage] = useLocalStorage<Language>('bgs-language', 'en');
   const t = translations[language];
   const [page, setPage] = useState<Page>('overview');
-  const [assets, setAssets] = useLocalStorage<Asset[]>('bgs-assets-v1', initialAssets);
-  const [approvals, setApprovals] = useLocalStorage<Approval[]>('bgs-approvals-v1', initialApprovals);
+  const [assets, setAssets] = useLocalStorage<Asset[]>('bgs-assets-v2', initialAssets);
+  const [approvals, setApprovals] = useLocalStorage<Approval[]>('bgs-approvals-v2', initialApprovals);
   const [contentItems, setContentItems] = useLocalStorage<ContentItem[]>('bgs-content-v1', initialContent);
   const [activities, setActivities] = useLocalStorage<ActivityItem[]>('bgs-activities-v1', initialActivities);
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -726,6 +735,22 @@ export default function App() {
           {t.common.submitDesign}
         </button>
       </PageHeader>
+
+      <section className="welcome-banner">
+        <div className="welcome-copy">
+          <span className="welcome-eyebrow"><Sparkles size={13} />{t.overview.heroEyebrow}</span>
+          <h2>{t.overview.heroTitle}</h2>
+          <p>{t.overview.heroText}</p>
+          <button className="button button-primary" onClick={() => navigate('identity')}>
+            {t.overview.heroAction}
+            <ArrowRight size={16} />
+          </button>
+        </div>
+        <div className="welcome-visual">
+          <img src="/images/hero-brand-governance.jpg" alt="" />
+          <span className="welcome-score"><BadgeCheck size={17} /><span><strong>94%</strong><small>{t.overview.compliance}</small></span></span>
+        </div>
+      </section>
 
       <div className="stats-grid">
         <StatCard
@@ -1245,9 +1270,15 @@ export default function App() {
         <div className="approval-grid">
           {filteredApprovals.map((approval) => (
             <article className="approval-card card" key={approval.id}>
-              <div className={`approval-art accent-${approval.accent}`}>
-                <span className="art-grid" />
-                <span className="approval-art-mark">b.</span>
+              <div className={`approval-art accent-${approval.accent} ${approval.image ? 'has-photo' : ''}`}>
+                {approval.image ? (
+                  <img className="approval-photo" src={approval.image} alt="" loading="lazy" />
+                ) : (
+                  <>
+                    <span className="art-grid" />
+                    <span className="approval-art-mark">b.</span>
+                  </>
+                )}
                 <span className="approval-id">{approval.id}</span>
                 <span className="approval-version">{approval.version}</span>
                 <button onClick={() => setReviewApproval(approval)} aria-label={t.common.viewDetails}><Eye size={18} /></button>
@@ -1473,10 +1504,16 @@ export default function App() {
       {reviewApproval && (
         <Modal title={t.approvals.reviewDesign} subtitle={`${reviewApproval.id} · ${reviewApproval.version}`} onClose={() => setReviewApproval(null)} wide>
           <div className="approval-review-modal">
-            <div className={`approval-review-art accent-${reviewApproval.accent}`}>
-              <span className="art-grid" />
-              <span className="approval-art-mark">b.</span>
-              <span>{reviewApproval.project}</span>
+            <div className={`approval-review-art accent-${reviewApproval.accent} ${reviewApproval.image ? 'has-photo' : ''}`}>
+              {reviewApproval.image ? (
+                <img className="approval-photo" src={reviewApproval.image} alt="" />
+              ) : (
+                <>
+                  <span className="art-grid" />
+                  <span className="approval-art-mark">b.</span>
+                </>
+              )}
+              <span className="approval-review-project">{reviewApproval.project}</span>
             </div>
             <div className="approval-review-details">
               <StatusBadge status={reviewApproval.status} t={t} />

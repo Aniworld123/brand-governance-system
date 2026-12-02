@@ -12,6 +12,7 @@ export const initialAssets: Asset[] = [
     status: 'approved',
     accent: 'sunset',
     format: 'PNG',
+    image: '/images/summer-campaign.jpg',
   },
   {
     id: 'AST-002',
@@ -24,6 +25,7 @@ export const initialAssets: Asset[] = [
     status: 'approved',
     accent: 'violet',
     format: 'MP4',
+    image: '/images/brand-story-film.jpg',
   },
   {
     id: 'AST-003',
@@ -36,6 +38,7 @@ export const initialAssets: Asset[] = [
     status: 'approved',
     accent: 'mono',
     format: 'ZIP',
+    image: '/images/hero-brand-governance.jpg',
   },
   {
     id: 'AST-004',
@@ -48,6 +51,7 @@ export const initialAssets: Asset[] = [
     status: 'pending',
     accent: 'ocean',
     format: 'FIG',
+    image: '/images/product-launch-social.jpg',
   },
   {
     id: 'AST-005',
@@ -60,6 +64,7 @@ export const initialAssets: Asset[] = [
     status: 'approved',
     accent: 'sand',
     format: 'PDF',
+    image: '/images/tone-of-voice.jpg',
   },
   {
     id: 'AST-006',
@@ -72,6 +77,7 @@ export const initialAssets: Asset[] = [
     status: 'draft',
     accent: 'forest',
     format: 'MP4',
+    image: '/images/people-culture.jpg',
   },
 ];
 
@@ -87,6 +93,7 @@ export const initialApprovals: Approval[] = [
     version: 'v3.2',
     accent: 'sunset',
     note: 'Updated hero composition and CTA hierarchy. Please verify the new co-branding lockup.',
+    image: '/images/summer-campaign.jpg',
   },
   {
     id: 'APR-1047',
@@ -99,6 +106,7 @@ export const initialApprovals: Approval[] = [
     version: 'v1.4',
     accent: 'violet',
     note: 'Includes social templates, event signage, and partner logo clear-space examples.',
+    image: '/images/partner-cobranding.jpg',
   },
   {
     id: 'APR-1046',
@@ -111,6 +119,7 @@ export const initialApprovals: Approval[] = [
     version: 'v2.1',
     accent: 'ocean',
     note: 'Illustration style is aligned. Secondary text needs stronger contrast on mobile.',
+    image: '/images/mobile-onboarding.jpg',
   },
   {
     id: 'APR-1045',
@@ -123,6 +132,7 @@ export const initialApprovals: Approval[] = [
     version: 'v2.0',
     accent: 'forest',
     note: 'Final case study layout, photography treatment, and customer quotation card.',
+    image: '/images/customer-story.jpg',
   },
 ];
 

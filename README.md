@@ -18,6 +18,7 @@ A polished, bilingual **English / Tiếng Việt** workspace for keeping every b
 ### Experience details
 
 - **Bilingual UI:** instant EN / VI switching, including Vietnamese-ready typography.
+- **Bespoke illustrations:** custom AI-generated 3D artwork for the overview, asset library, video stories, campaigns, and approval workflows.
 - **Orange–white design system:** responsive desktop, tablet, and mobile layouts.
 - **Working interactions:** global search, notifications, filters, uploads, content review, design decisions, downloads, clipboard actions, and CSV export.
 - **Local persistence:** language and workflow data are stored in `localStorage`; no backend is required for the demo.
