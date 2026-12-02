@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="160" viewBox="0 0 520 160">
+  <rect width="520" height="160" rx="20" fill="#F0EFED"/>
+  <g transform="translate(35 35)">
+    <rect width="90" height="90" rx="25" fill="#44403C"/>
+    <path d="M23 65 39 25h9l18 40h-9l-3-8H35l-3 8h-9Zm15-15h13l-6.5-16L38 50Z" fill="#F0EFED"/>
+    <path d="M65 25h7v40h-7z" fill="#F0EFED" opacity=".65"/>
+  </g>
+  <g transform="translate(150 51)">
+    <text x="0" y="40" fill="#44403C" font-family="Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-3">brandly</text>
+    <text x="3" y="66" fill="#44403C" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="4" opacity=".72">BRAND GOVERNANCE</text>
+  </g>
+</svg>

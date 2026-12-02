@@ -1,0 +1,42 @@
+BRANDLY — BRAND GOVERNANCE GUIDELINES
+Version 1.0 · December 2026
+
+1. BRAND IDEA
+Make every brand touchpoint clear, consistent, and recognizably Brandly.
+
+2. LOGO
+• Use the official SVG files supplied in the Brand Identity module.
+• Preserve clear space equal to the height of the brand-symbol on every side.
+• Never stretch, rotate, redraw, recolor, or add shadows to the logo.
+• Use the reversed logo on dark backgrounds and the monochrome logo for one-color print.
+
+3. COLOR
+Ember Orange   #F97316   Primary
+Burnt Orange   #EA580C   Primary dark
+Soft Peach     #FFEDD5   Surface
+Warm Ink       #1C1917   Text
+Cloud White    #FFFCF8   Background
+
+4. TYPOGRAPHY
+Primary: Plus Jakarta Sans — Regular, Medium, SemiBold, Bold.
+Vietnamese: Be Vietnam Pro — use for Vietnamese-first communications.
+Maintain generous line height and strong contrast for accessible reading.
+
+5. CONTENT
+Write in a clear, warm, confident voice. Prefer useful specifics over claims.
+Complete brand and legal checks before publication.
+
+6. GOVERNANCE
+Approved assets and decisions are the source of truth. Record exceptions in the
+approval workflow so every team can understand the final decision.
+
+---
+
+CẨM NANG THƯƠNG HIỆU BRANDLY — TÓM TẮT TIẾNG VIỆT
+
+• Luôn sử dụng tệp logo SVG chính thức; không kéo giãn, xoay hoặc đổi màu logo.
+• Giữ khoảng trống an toàn và độ tương phản theo đúng hướng dẫn.
+• Màu chủ đạo: cam #F97316; màu nhấn đậm: #EA580C.
+• Font chính: Plus Jakarta Sans. Ưu tiên Be Vietnam Pro cho nội dung tiếng Việt.
+• Nội dung cần rõ ràng, ấm áp, tự tin và hoàn tất kiểm tra trước khi xuất bản.
+• Mọi ngoại lệ phải được ghi nhận trong quy trình phê duyệt.
